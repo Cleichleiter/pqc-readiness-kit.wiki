@@ -192,3 +192,19 @@ Share reports on a need-to-know basis
 Sanitize data before external distribution
 
 The toolkit assumes users are operating within established security and governance practices.
+
+Next Steps
+
+After reviewing outputs, common next actions include:
+
+Creating a cryptographic dependency register
+
+Engaging vendors with targeted questions
+
+Incorporating findings into long-term architecture planning
+
+Scheduling periodic re-inventory to track change over time
+
+For details on how findings are generated, see the Methodology wiki page.
+
+For configuration and execution guidance, refer to the main repository README.
